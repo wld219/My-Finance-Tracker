@@ -1,4 +1,4 @@
-# Budget Tracker – README
+# Budget Tracker
 
 ## Overview
 This is a simple PHP-based Budget Tracker application that supports user registration, login, transaction tracking, and profile management.  
